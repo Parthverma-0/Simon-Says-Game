@@ -1,0 +1,36 @@
+*{
+    text-align: center;
+}
+.box{
+    height: 250px;
+    width: 250px;
+    background-color: red;
+    border-radius: 50px;
+    border: 10px solid black;
+    margin: 20px 20px;
+}
+.box-container{
+    display: flex;
+    justify-content: center;
+}
+.box1{
+    background-color: magenta;
+}
+.box2{
+    background-color: rgb(255, 102, 0);
+}
+.box3{
+    background-color: cyan;
+}
+.box4{
+    background-color: #1E90FF ;
+}
+.flash{
+    background-color: white;
+}
+.userFlash{
+    background-color: lightgreen;
+}
+.body{
+    background-color: red;
+}
