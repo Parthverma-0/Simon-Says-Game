@@ -19,7 +19,7 @@ Technologies Used
 HTML, CSS, JavaScript
 
 Code Overview
--The sequence to repeat is stored in game
--User input is tracked in user
--Functions for flashing boxes, checking answers, and level up
--Event listeners for starting the game and for box clicks
+-The sequence to repeat is stored in game.
+-User input is tracked in user.
+-Functions for flashing boxes, checking answers, and level up.
+-Event listeners for starting the game and for box clicks.
